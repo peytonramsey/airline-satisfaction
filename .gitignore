@@ -1,0 +1,8 @@
+.venv/
+data/
+runs/
+catboost_info/
+oof_*.csv
+submission_*.csv
+__pycache__/
+.ipynb_checkpoints/
