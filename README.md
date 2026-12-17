@@ -8,8 +8,6 @@ The competition data is synthetic, generated from the original
 dataset. It has about 700k training rows and 300k test rows, and entries are scored
 by **ROC AUC**.
 
-<!-- TODO: competition link -->
-
 ## Approach
 - **EDA and a baseline:** logistic regression on 7 hand-picked features (AUC about 0.879).
 - **Gradient boosting:** LightGBM, XGBoost and CatBoost on all features, with
